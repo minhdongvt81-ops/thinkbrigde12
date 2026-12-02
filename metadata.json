@@ -1,0 +1,8 @@
+{
+  "name": "ThinkBridge",
+  "description": "Nền tảng AI Chat học tập gợi mở từng bước giúp học sinh rèn tư duy tự lập và giúp giáo viên theo dõi tiến độ lớp học theo thời gian thực.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
